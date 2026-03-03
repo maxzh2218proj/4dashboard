@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "qtk2108##tu",
+    "database": "monitoring-db",
+    "host": "localhost",
+    "dialect": "postgres"
+  }
+}
